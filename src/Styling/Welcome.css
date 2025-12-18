@@ -1,0 +1,49 @@
+.welcome-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.welcome-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 40px;
+  text-align: center;
+  color: white;
+  width: 400px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.welcome-box p {
+  margin: 15px 0 25px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.logout-btn,
+.dashboard-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn {
+  background-color: white;
+  color: #ff6a00;
+}
+
+.dashboard-btn {
+  background-color: #1b1f3a;
+  color: white;
+}
